@@ -1,1 +1,15 @@
+# Variables de entorno
+.env
+
+# Archivos generados
+target/
+
+# IDEs
+.idea/
+.vscode/
+
+# macOS
 .DS_Store
+
+# Logs
+*.log
